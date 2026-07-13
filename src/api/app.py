@@ -3,7 +3,7 @@ FastAPI-сервис поиска по vk_posts (Qdrant) + RAG-суммариз�
 
 Эндпоинты:
   POST /search  {"query": "...", "top_k": 10} 
-  POST /ask     {"query": "..."} 
+  POST /ask     {"query": "...", "top_k": 5}
 """
 
 import os
