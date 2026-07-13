@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Поисковик VK постов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+</head>
+<body>
+
+<div class="page">
+  <div class="container">
+    <h1>Поиск по постам паблика VK <a href="https://vk.com/overhear" target="_blank">«Подслушано»</a></h1>
+
+    <div class="card">
+      <textarea id="query" rows="4" placeholder="Например: трудности в отношениях"></textarea>
+
+      <div class="filter-badge">
+        <span class="filter-label">Количество постов</span>
+        <div class="segmented" id="topKGroup">
+          <button type="button" class="seg-option" data-value="5">5</button>
+          <button type="button" class="seg-option seg-active" data-value="10">10</button>
+          <button type="button" class="seg-option" data-value="15">15</button>
+          <button type="button" class="seg-option" data-value="20">20</button>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="btnSearch" class="btn btn-primary">
+          <span>Найти посты</span>
+        </button>
+        <button id="btnAsk" class="btn btn-accent">
+          <span>Спросить LLM</span>
+        </button>
+      </div>
+    </div>
+    <div id="answer"></div>
+    <div id="results"></div>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
